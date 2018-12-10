@@ -1,3 +1,8 @@
+> "There was a War to conquer Earth.
+> We didn't even lose it.
+> We just watched as powers beyond our comprehension fought for our planet.
+
+
 > Once [[Neoma]] consolidated its power on Earth, it offered a Gift to Humanity: the possibility to become Neoma.
 > Humanity accepted the Gift, embraced Neoma and merged with it.
 >
