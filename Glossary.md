@@ -1,5 +1,5 @@
 
-### Earth Permit ("Eepees")
+### (Earth) Permits
 Any non-Neoma extra terrestrial that Neoma allows on Earth.
 
 ### Midder
