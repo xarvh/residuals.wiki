@@ -13,5 +13,6 @@ San People
 Iroquois and how they lived communally and shared everything
 ------------------------------------------------------------
 First chapter of a People’s History of the United States by Howard Zinn.
+Iroquois constitution (aka the Great Laws of Peace)
 
 (ping https://www.reddit.com/user/anonx612_r/ )
