@@ -17,3 +17,7 @@ The humans that did not merge with Neoma
 
 ### Sixleg
 Used by most Eepees for any animal native of Earth, including [[Residuals]].
+
+
+### Consciousness
+"Corporation"
