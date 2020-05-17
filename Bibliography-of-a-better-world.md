@@ -17,3 +17,7 @@ Iroquois constitution (aka the Great Laws of Peace)
 https://archive.org/details/economicsiroquoi00stitrich/page/n6/mode/2up
 
 (ping https://www.reddit.com/user/anonx612_r/ )
+
+Piaroa
+------
+https://en.wikipedia.org/wiki/Piaroa_people
