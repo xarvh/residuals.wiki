@@ -17,7 +17,7 @@ Themes:
 
 * Colonialism: hey white Europeans, do you want to know how it feels to be colonised?
 
-* Another World Is Possible: no gods, no masters, no money. Gift economy, the only wealth is social.
+* Another World Is Possible: no gods, no masters, no money. Gift economy, the only personal wealth is social.
 
 * Comfort the Disturbed: this game is wholesome and playing it will make you feel good.
 
