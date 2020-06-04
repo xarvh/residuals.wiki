@@ -7,6 +7,8 @@ _Officially, Humanity doesn't exist any more. The few survivors are just called 
 _Yet, we shall have all eternity to be dead. Now, we live._
 
 
+***
+
 Residuals will be a post-apocalyptic clone of the likes of Harvest Moon and Stardew Valley.
 
 Themes:
