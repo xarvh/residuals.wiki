@@ -1,10 +1,10 @@
-> I imagine we would have gladly died defending our home, Earth.
+_I imagine we would have gladly died defending our home, Earth._
 
-> But as the invaders fought each other with technology beyond our understanding, we could only watch impotent, helplessly caught in the crossfire, too insignificant to even be defeated.
+_But as the invaders fought each other with technology beyond our understanding, we could only watch impotent, helplessly caught in the crossfire, too insignificant to even be defeated._
 
-> Officially, Humanity doesn't exist any more. The few survivors are just called Residuals.
+_Officially, Humanity doesn't exist any more. The few survivors are just called Residuals._
 
-> Yet, we shall have all eternity to be dead. Now, we live.
+_Yet, we shall have all eternity to be dead. Now, we live._
 
 
 Residuals will be a post-apocalyptic clone of the likes of Harvest Moon and Stardew Valley.
