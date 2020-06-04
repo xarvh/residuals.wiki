@@ -1,10 +1,12 @@
-_I imagine we would have gladly died defending our home, Earth._
+_There was a War to conquer Earth..._
 
-_But as the invaders fought each other with technology beyond our understanding, we could only watch impotent, helplessly caught in the crossfire, too insignificant to even be defeated._
+_We didn't even lose it._
+
+_As the invaders fought each other with technology beyond our comprehension, we could only watch impotent, helplessly caught in the crossfire, frightened and insignificant._
 
 _Officially, Humanity doesn't exist any more. The few survivors are just called Residuals._
 
-_Yet, we shall have all eternity to be dead. Now, we live._
+_And yet... We shall have all eternity to be dead. Now, we live._
 
 
 ***
